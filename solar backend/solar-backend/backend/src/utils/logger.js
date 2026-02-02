@@ -1,0 +1,30 @@
+/**
+ * Simple logger utility
+ * In production, consider using Winston or Pino for more advanced logging
+ */
+
+const isDevelopment = process.env.NODE_ENV !== 'production';
+
+const logger = {
+  info: (message, ...args) => {
+    if (isDevelopment) {
+      console.log(`[INFO] ${message}`, ...args);
+    }
+  },
+
+  error: (message, ...args) => {
+    console.error(`[ERROR] ${message}`, ...args);
+  },
+
+  warn: (message, ...args) => {
+    console.warn(`[WARN] ${message}`, ...args);
+  },
+
+  debug: (message, ...args) => {
+    if (isDevelopment) {
+      console.log(`[DEBUG] ${message}`, ...args);
+    }
+  }
+};
+
+module.exports = logger;

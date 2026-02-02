@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "West Java" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[106.3, -5.9], [108.8, -6.3], [108.6, -7.8], [106.4, -7.7], [106.3, -5.9]]
+        ]
+      }
+    }
+  ]
+}
